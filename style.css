@@ -1,0 +1,45 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 40px 48px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+#contador {
+  font-size: 80px;
+  font-weight: bold;
+  color: #504f2c;     
+  margin-bottom: 24px;
+  transition: color 0.4s ease; 
+}
+
+
+#contador.en-diez {
+  color: #b80505;
+}
+
+
+
+button:active {
+  transform: scale(0.96);
+  opacity: 0.85;
+}
+
+
+
